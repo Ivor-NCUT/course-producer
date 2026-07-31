@@ -5,8 +5,9 @@ import { existsSync, lstatSync, mkdirSync, readlinkSync, symlinkSync, unlinkSync
 import { homedir } from "node:os";
 import path from "node:path";
 import process from "node:process";
+import { fileURLToPath } from "node:url";
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const target = path.resolve(process.env.CODEX_HOME || path.join(homedir(), ".codex"), "skills");
 const force = process.argv.includes("--force");
 mkdirSync(target, { recursive: true });
