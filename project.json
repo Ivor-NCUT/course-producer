@@ -1,0 +1,21 @@
+{
+  "project_name": "course-producer",
+  "display_name": "课程制作人",
+  "version": "1.0.0",
+  "license": "MIT",
+  "entry_skill": "course-producer",
+  "experts": [
+    "course-aesthetic-alignment",
+    "course-interview-design",
+    "course-knowledge-extraction",
+    "course-lark-delivery",
+    "course-lesson-writing",
+    "course-material-intake",
+    "course-outline-design",
+    "course-pilot-iteration",
+    "course-positioning",
+    "course-poster-planning",
+    "course-quality-editor"
+  ],
+  "behavior_change": false
+}
