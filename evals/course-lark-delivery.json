@@ -15,6 +15,11 @@
       "id": "missing-review-queue",
       "prompt": "文档交付成功，但找不到 CEO 审查队列表。",
       "assertions": ["不硬编码表 token", "记录非阻塞 blocker", "不否定已验证文档交付"]
+    },
+    {
+      "id": "comment-preserving-batch-overwrite",
+      "prompt": "把 14 篇带评论和回复的课程稿原位更新；跨课终审发现其中 4 篇重复。",
+      "assertions": ["写前备份正文 revision 和全部评论线程", "一次更新一篇并立即回读正文与评论 thread id", "评论或回复丢失时停止批次并恢复", "只二次写入命中的 4 篇", "生成 lark-delivery-receipt.json"]
     }
   ]
 }

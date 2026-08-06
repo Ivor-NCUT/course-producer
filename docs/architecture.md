@@ -115,6 +115,7 @@ intake
     ├── course-blueprint.md
     ├── lessons/
     ├── review.jsonl
+    ├── lark-delivery-receipt.json
     └── pilot/
 ```
 
