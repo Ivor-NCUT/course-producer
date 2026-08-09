@@ -10,6 +10,7 @@ description: 根据课程定位与证据化知识卡设计成果优先、螺旋�
 
 ## 执行流程
 
+0. 若 `knowledge-graph/manifest.json` 与当前知识卡指纹一致，优先用 `graphify query "<学员问题、成果或概念>" --graph .course-producer/artifacts/knowledge-graph/graph.json --budget 1200` 找候选卡及关系；Graphify 不可用或图过期时检索 `knowledge-cards.jsonl`。所有候选都回到知识卡和来源核验，不把图推断写成事实。
 1. 按学员的紧迫程度和使用场景分组，不按知识分类或专家讲述顺序分组。
 2. 为每组确定最短可用成果：学员学完这个模块能交付什么、采取什么动作、用什么标准判断完成。
 3. 让第一模块服务最紧急学员并交付独立成果；第二模块必须再交付另一阶段性成果。学员只学前一或前两模块，也能向前行动。

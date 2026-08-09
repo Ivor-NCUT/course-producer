@@ -10,6 +10,8 @@ Course Producer 是独立原创实现。它研究了 [dontbesilent2025/dbskill](
 (c) 2026 Matt Pocock。只采用学员起点、检索、间隔、交错和反馈判断，不复制其 HTML
 lesson、组件库或学习工作区结构。
 
+知识图查询兼容 [Graphify](https://github.com/Graphify-Labs/graphify/tree/09a34ad87a6c522757da1bfb8c2c209e523a4e55) 的 Apache-2.0 图格式与 CLI，研究固定 commit `09a34ad87a6c522757da1bfb8c2c209e523a4e55`。本仓库不复制或打包 Graphify 代码，只把它作为可选外部查询运行时。
+
 dbskill 当前采用 CC BY-NC 4.0。其“主路由 + 多个细分 Skill + 文件型知识库”的公开结构可用于理解一种架构思路；其具体 `SKILL.md`、知识原子、方法论文档、脚本、图片和文案不进入 Course Producer。
 
 ## 来源分层

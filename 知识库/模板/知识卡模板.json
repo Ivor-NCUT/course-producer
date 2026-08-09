@@ -13,6 +13,8 @@
   "outputs": [],
   "completion_criteria": [],
   "boundaries": [],
+  "concepts": [],
+  "relations": [],
   "verification_status": "supported",
   "conflict_group": null
 }

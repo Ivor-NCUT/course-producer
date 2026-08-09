@@ -66,6 +66,7 @@
 - `positioning.md`：课程定位；
 - `interview-guide.md`：动态专家访谈提纲；
 - `knowledge-cards.jsonl`：带来源的知识卡；
+- `knowledge-graph/`：从知识卡生成的可查询导航图，命中后仍回到原始证据；
 - `course-blueprint.md`：成果优先课纲；
 - `lessons/*.md`：逐章课程稿；
 - `review.jsonl`：审校问题、证据、动作和处理状态；

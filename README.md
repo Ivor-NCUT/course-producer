@@ -83,7 +83,7 @@ node tools/install.mjs
 不想克隆仓库时，可前往 [Releases](https://github.com/Ivor-NCUT/course-producer/releases/latest) 下载完整套件或单个 Skill 压缩包。
 
 > [!NOTE]
-> 飞书材料读取与交付需要已经安装并授权的 `lark-cli` 及对应 Lark Skills；海报画板还需要 `beautiful-feishu-whiteboard`。这些能力不可用时，本地生产链仍可运行，相关写入会明确停在阻塞项。
+> 飞书材料读取与交付需要已经安装并授权的 `lark-cli` 及对应 Lark Skills；海报画板还需要 `beautiful-feishu-whiteboard`。知识萃取会生成可追溯知识图；安装 Graphify 后可优先做范围查询，未安装时自动回退知识卡检索，不影响本地生产链。
 
 ## 🧭 一条可以断点续跑的生产线
 
@@ -143,6 +143,7 @@ node tools/install.mjs
     ├── positioning.md          # 课程定位
     ├── interview-guide.md      # 专家访谈提纲
     ├── knowledge-cards.jsonl   # 带来源的知识卡
+    ├── knowledge-graph/        # Graphify 兼容导航图与输入指纹
     ├── course-blueprint.md     # 成果优先课纲
     ├── lessons/                # 逐章课程稿
     └── review.jsonl            # 审校记录
