@@ -53,6 +53,7 @@
 | 海报文案和比例 | `course-poster-planning` + 知识库 | 保留可执行排版规格 |
 | 飞书画板原型 | `course-poster-planning` | 调用既有白板 Skill，不复制其实现 |
 | 用户改稿、满意与 A/B 选择学习 | `course-aesthetic-alignment` | 区分作品满意与长期规则，经过证据门后才演化 |
+| 学员起点、检索、间隔、交错与反馈 | `course-positioning` + `course-outline-design` + `course-lesson-writing` + `course-pilot-iteration` | 改编 `mattpocock/skills` 的 MIT 教学判断，不采用其独立学习工作区 |
 
 ## 新增能力
 

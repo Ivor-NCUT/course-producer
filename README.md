@@ -210,7 +210,7 @@ docs/            教程、架构、来源和许可边界
 
 ## 📚 来源与许可
 
-本项目研究了 [dontbesilent2025/dbskill](https://github.com/dontbesilent2025/dbskill) 的“主路由 + 原子 Skill + 文件型知识库”架构，以及目标验收、问题约束、知识版本治理和反馈回流等通用问题。课程规则均面向课程场景原创重写，不复制其 CC BY-NC 4.0 内容、代码或知识原子。完整说明见 [许可和来源边界](docs/licensing-and-provenance.md)。
+本项目研究了 [dontbesilent2025/dbskill](https://github.com/dontbesilent2025/dbskill) 的“主路由 + 原子 Skill + 文件型知识库”架构，并改编 [mattpocock/skills](https://github.com/mattpocock/skills) 中 MIT 许可的学员起点、检索、间隔、交错与反馈判断。课程阶段、状态和交付协议仍由本项目维护；完整说明见 [许可和来源边界](docs/licensing-and-provenance.md)。
 
 Course Producer 自有代码与原创文档采用 [MIT License](LICENSE)。外部工具、用户材料与引用内容仍遵循各自许可和授权边界。
 
