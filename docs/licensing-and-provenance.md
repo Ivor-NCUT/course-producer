@@ -4,6 +4,12 @@
 
 Course Producer 是独立原创实现。它研究了 [dontbesilent2025/dbskill](https://github.com/dontbesilent2025/dbskill) 的产品结构，但不复制该仓库的受限内容。
 
+学习科学检查改编自 MIT 许可的
+[`mattpocock/skills`](https://github.com/mattpocock/skills/tree/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/productivity/teach)
+`teach` Skill，固定 commit `84fdeffd12f2ee307994d1eb6feb48173b6e0502`，Copyright
+(c) 2026 Matt Pocock。只采用学员起点、检索、间隔、交错和反馈判断，不复制其 HTML
+lesson、组件库或学习工作区结构。
+
 dbskill 当前采用 CC BY-NC 4.0。其“主路由 + 多个细分 Skill + 文件型知识库”的公开结构可用于理解一种架构思路；其具体 `SKILL.md`、知识原子、方法论文档、脚本、图片和文案不进入 Course Producer。
 
 ## 来源分层
@@ -15,6 +21,7 @@ dbskill 当前采用 CC BY-NC 4.0。其“主路由 + 多个细分 Skill + 文�
 | dbskill | 架构研究结论 | 只记录“借鉴实现”决策，不复制内容 |
 | 已安装伴随 Skills | 调用接口和兼容说明 | 不把伴随 Skill 文件打进本仓库 |
 | 平台与 CLI 文档 | 必要命令和验证模式 | 只保留最小、可验证的操作说明 |
+| `mattpocock/skills` | MIT 教学判断 | 保留来源与固定 commit，按现有课程阶段改编 |
 
 ## dbskill 研究结论
 

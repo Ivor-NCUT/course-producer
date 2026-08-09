@@ -1,7 +1,7 @@
 {
   "project_name": "course-producer",
   "display_name": "课程制作人",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "license": "MIT",
   "entry_skill": "course-producer",
   "experts": [
@@ -17,5 +17,5 @@
     "course-poster-planning",
     "course-quality-editor"
   ],
-  "behavior_change": false
+  "behavior_change": true
 }
