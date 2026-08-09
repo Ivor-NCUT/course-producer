@@ -27,7 +27,7 @@ description: 面向 Codex Goal 长时运行的课程制作主路由。把本地�
 | 材料清单与可读性缺口 | `course-material-intake` | `materials.jsonl` 已生成并验证 |
 | 课程对象、挑战与学习成果 | `course-positioning` | `positioning.md` 完整且矛盾已登记 |
 | 行业专家知识萃取提纲 | `course-interview-design` | 访谈提纲、追问条件和记录结构完整 |
-| 有来源的知识卡 | `course-knowledge-extraction` | 知识卡均有 `source_id` 或待确认标记 |
+| 有来源的知识卡 | `course-knowledge-extraction` | 知识卡均有来源，且知识图导航指纹对应当前卡片 |
 | 成果优先课纲 | `course-outline-design` | 模块对象、问题、成果、章节和递进关系完整 |
 | 可讲、可录的分章逐字稿 | `course-lesson-writing` | 目标章节已写并通过章节级检查 |
 | 逻辑、事实和 AI 坏味道审校 | `course-quality-editor` | `review.jsonl` 与修订稿一致 |
@@ -82,6 +82,7 @@ description: 面向 Codex Goal 长时运行的课程制作主路由。把本地�
 ## 证据与写作边界
 
 - 事实、数字、案例、背书和讲师原话必须能指向材料来源。
+- 知识图只负责缩小检索范围；课纲和正文仍以知识卡与原始证据为准。Graphify 不可用时回退 JSONL，不阻塞流程。
 - 缺少来源时标为待确认，不用通用常识补成用户事实。
 - 保留讲师观点和个人语言；审校可以改结构、连续性和表达，不能偷换立场。
 - 课程稿要像老师连续讲课，不写成散文诗、报告或短视频字幕。

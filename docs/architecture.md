@@ -50,7 +50,7 @@ tools/course-project.mjs               确定性状态机、材料指纹和完�
 | `course-material-intake` | 盘点并登记课程材料 | 文件夹、URL、现有转录 | `materials.jsonl`、缺口报告 |
 | `course-positioning` | 确定课程定位 | 材料索引、用户约束 | `positioning.md`、待决策项 |
 | `course-interview-design` | 设计动态专家访谈 | 定位、材料缺口 | `interview-guide.md`、记录结构 |
-| `course-knowledge-extraction` | 从证据提取知识卡 | 转录、文件、来源索引 | `knowledge-cards.jsonl` |
+| `course-knowledge-extraction` | 从证据提取知识卡并生成导航图 | 转录、文件、来源索引 | `knowledge-cards.jsonl`、`knowledge-graph/` |
 | `course-outline-design` | 设计成果优先课纲 | 定位、知识卡 | `course-blueprint.md` |
 | `course-lesson-writing` | 分章写正式逐字稿 | 课纲、知识卡、讲师原话 | `lessons/*.md` |
 | `course-quality-editor` | 审校并形成修订闭环 | 课纲、章节稿、证据索引 | `review.jsonl`、修订稿 |
@@ -112,6 +112,9 @@ intake
     ├── positioning.md
     ├── interview-guide.md
     ├── knowledge-cards.jsonl
+    ├── knowledge-graph/
+    │   ├── graph.json
+    │   └── manifest.json
     ├── course-blueprint.md
     ├── lessons/
     ├── review.jsonl
@@ -168,6 +171,7 @@ intake
 | `dbs-goal`、`dbs-good-question`、`dbs-knowledge`、`dbs-content-system`、`dbs-learning`、`dbs-decision`、`dbs-deconstruct`、`dbs-logic-continuity`、`dbs-ai-check` | 研究其处理的通用问题，在课程定位、访谈、材料治理、知识萃取、试讲迭代与审校中原创设计；检测到已安装时可作为额外复核，不要求安装 |
 | `lark-cli` 与飞书 Skills | 仅飞书材料读取和交付时需要；所有写入后必须回读验证 |
 | `beautiful-feishu-whiteboard` | 仅海报画板原型阶段需要；不可用时仍交付完整文字方案 |
+| Graphify | 可选查询运行时；读取由知识卡确定性生成的兼容图，不直接摄取原始课程材料；不可用时回退 JSONL |
 | 文档、PDF、音频工具 | 优先调用 Codex 已有 Skills 和平台工具；材料摄取层只登记证据，不自研格式解析框架 |
 
 ## Issue 实施顺序

@@ -19,8 +19,9 @@ description: 从访谈转录、课程文件和 materials.jsonl 中提取带证�
 6. 事实、数字和背书缺少可核证来源时转为 `claim_to_verify`；讲师观点可以以其原话为证据，但不能证明外部事实。
 7. 为方法卡补齐适用场景、输入、步骤、输出、完成标准和失败边界。原材料没有的字段标为 `unknown`，不补造。
 8. 合并语义重复卡时保留全部证据；互相冲突的卡不得合并，设置同一 `conflict_group`。
-9. 为需要组合使用的卡记录关系，关系只表达可证实的 `supports`、`explains`、`contradicts` 或 `depends_on`；没有证据时不猜关系。
+9. 为每张卡补充少量、可检索的 `concepts`；为需要组合使用的卡记录 `relations`，只表达可证实的 `supports`、`explains`、`contradicts` 或 `depends_on`，并写明 `target_card_id`。没有证据时不猜关系。
 10. 输出 `.course-producer/artifacts/knowledge-cards.jsonl`，逐行校验 JSON、唯一 id、来源和定位符。
+11. 校验通过后运行 `node skills/course-knowledge-extraction/scripts/course-knowledge-graph.mjs --root <课程项目目录>`，生成 `.course-producer/artifacts/knowledge-graph/graph.json` 与 `manifest.json`。这是从知识卡确定性生成的导航副本，不直接上传或重解析原始转写。
 
 ## 完成检查
 
@@ -29,6 +30,9 @@ description: 从访谈转录、课程文件和 materials.jsonl 中提取带证�
 - 无来源的事实主张没有混入 data 卡。
 - 方法卡没有把未知步骤补成常识答案。
 - 冲突、重复和待验证状态可见。
+- `knowledge-graph/manifest.json` 的输入指纹对应当前知识卡；图节点仍保留 `card_id + source_id + evidence_locator`。
 - 大规模材料先经过代表性样本验证，卡片边界与关系规则稳定后才分批扩展。
 
-完成后把知识卡交给 `course-outline-design`。
+若本机有 Graphify，可用 `graphify query "<问题>" --graph .course-producer/artifacts/knowledge-graph/graph.json --budget 1200` 做范围检索；Graphify 缺失时直接检索 JSONL，不阻塞课程生产。查询结果只是导航候选，写课前仍须回到知识卡和原始证据。
+
+完成后把知识卡和知识图导航交给 `course-outline-design`。
