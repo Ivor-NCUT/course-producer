@@ -27,7 +27,7 @@
 ### 你手里的材料
 
 - 几小时的访谈录音或飞书妙记
-- Word、PDF、旧课纲和零散笔记
+- Word、PDF、EPUB/MOBI 参考书、旧课纲和零散笔记
 - 写了一半、风格不统一的课程稿
 - 散落在本地与飞书里的反馈和评论
 
@@ -99,7 +99,7 @@ node tools/install.mjs
 
 | 阶段 | 它具体做什么 | 留下什么 |
 |---|---|---|
-| 材料摄取 | 盘点文件与飞书来源，区分课程证据、指令和闲聊 | `materials.jsonl`、缺口报告 |
+| 材料摄取 | 盘点文件与飞书来源，按课程用途处理书籍，区分课程证据、指令和闲聊 | `materials.jsonl`、缺口报告 |
 | 定位与访谈 | 明确学员、场景、成果和约束，只追问会改变结果的问题 | 定位稿、动态访谈提纲 |
 | 知识与课纲 | 提取带来源的知识卡，让最着急的学员先拿到成果 | 知识卡、成果优先课纲 |
 | 写作与审校 | 分章写可讲、可录、可审的稿件，检查事实与口播节奏 | 逐字稿、`review.jsonl` |
@@ -211,7 +211,7 @@ docs/            教程、架构、来源和许可边界
 
 ## 📚 来源与许可
 
-本项目研究了 [dontbesilent2025/dbskill](https://github.com/dontbesilent2025/dbskill) 的“主路由 + 原子 Skill + 文件型知识库”架构，并改编 [mattpocock/skills](https://github.com/mattpocock/skills) 中 MIT 许可的学员起点、检索、间隔、交错与反馈判断。课程阶段、状态和交付协议仍由本项目维护；完整说明见 [许可和来源边界](docs/licensing-and-provenance.md)。
+本项目研究了 [dontbesilent2025/dbskill](https://github.com/dontbesilent2025/dbskill) 的“主路由 + 原子 Skill + 文件型知识库”架构，并改编 [mattpocock/skills](https://github.com/mattpocock/skills) 中 MIT 许可的学员起点、检索、间隔、交错与反馈判断，以及 [coreyhaines31/makerskills](https://github.com/coreyhaines31/makerskills) 中 MIT 许可的书籍处理模式。课程阶段、状态、证据和交付协议仍由本项目维护；完整说明见 [许可和来源边界](docs/licensing-and-provenance.md)。
 
 Course Producer 自有代码与原创文档采用 [MIT License](LICENSE)。外部工具、用户材料与引用内容仍遵循各自许可和授权边界。
 
