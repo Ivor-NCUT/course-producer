@@ -54,6 +54,7 @@
 | 飞书画板原型 | `course-poster-planning` | 调用既有白板 Skill，不复制其实现 |
 | 用户改稿、满意与 A/B 选择学习 | `course-aesthetic-alignment` | 区分作品满意与长期规则，经过证据门后才演化 |
 | 学员起点、检索、间隔、交错与反馈 | `course-positioning` + `course-outline-design` + `course-lesson-writing` + `course-pilot-iteration` | 改编 `mattpocock/skills` 的 MIT 教学判断，不采用其独立学习工作区 |
+| 书籍按章节笔记、全书摘要、短引文与自测处理 | `course-material-intake` + `course-knowledge-extraction` | 改编 `coreyhaines31/makerskills` 的 MIT `read-book` 模式；按课程证据用途重写，不安装上游 Skill 或复制其工具链 |
 
 ## 新增能力
 
@@ -68,6 +69,7 @@
 - 原创知识原子与方法论真源分层；
 - 可构建、可验证的多 Skill 发布包。
 - 从证据化知识卡确定性生成 Graphify 兼容导航图，并在课纲与写课时按需查询、回源核验。
+- 书籍材料的处理模式、章节覆盖、引用位置与派生自测内容边界。
 - 项目级内容审美档案、正反例、改稿轨迹、偏好对与 Judge rubric。
 - 可被推翻的试讲假设、真实学员证据、最小修订与追加式结果回填。
 

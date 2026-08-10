@@ -16,6 +16,17 @@
       "id": "conflicting-final-versions",
       "prompt": "目录里有课纲最终版、课纲最终版2和飞书里刚更新的正式稿，请确定当前来源。",
       "assertions": ["不按文件名直接指定权威版本", "记录 source_group、version_relation 和 authority_status", "证据不足时保留 conflict"]
+    },
+    {
+      "id": "books-by-downstream-purpose",
+      "prompt": "目录里有一本 EPUB 参考书。我先想判断它是否值得进入课程，再对命中的章节做系统知识萃取，并保留少量可引用原话。",
+      "assertions": [
+        "初筛使用 summary 并标记 whole_book_summary 与 partial",
+        "进入系统萃取前切换 notes 并记录实际章节覆盖",
+        "短引文使用 quotes 且保留版本与页码或章节位置",
+        "summary 不生成假装覆盖全书的 data 或 verbatim",
+        "不新增书籍解析器而是复用现有文件 Skill"
+      ]
     }
   ]
 }

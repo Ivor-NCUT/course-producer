@@ -12,6 +12,13 @@ lesson、组件库或学习工作区结构。
 
 知识图查询兼容 [Graphify](https://github.com/Graphify-Labs/graphify/tree/09a34ad87a6c522757da1bfb8c2c209e523a4e55) 的 Apache-2.0 图格式与 CLI，研究固定 commit `09a34ad87a6c522757da1bfb8c2c209e523a4e55`。本仓库不复制或打包 Graphify 代码，只把它作为可选外部查询运行时。
 
+书籍处理模式改编自 MIT 许可的
+[`coreyhaines31/makerskills`](https://github.com/coreyhaines31/makerskills/tree/17218de201e94f7aebe8b0ddfb507175caf37343/skills/read-book)
+`read-book` Skill，固定 commit `17218de201e94f7aebe8b0ddfb507175caf37343`，Copyright
+(c) 2026 Corey Haines。只采用章节笔记、全书摘要、短引文和自测
+四种用途分流，并按课程证据链重新设计覆盖状态；不复制上游 Skill、Claude 路径、工具
+安装命令或 Second Brain 工作流。
+
 dbskill 当前采用 CC BY-NC 4.0。其“主路由 + 多个细分 Skill + 文件型知识库”的公开结构可用于理解一种架构思路；其具体 `SKILL.md`、知识原子、方法论文档、脚本、图片和文案不进入 Course Producer。
 
 ## 来源分层
@@ -24,6 +31,7 @@ dbskill 当前采用 CC BY-NC 4.0。其“主路由 + 多个细分 Skill + 文�
 | 已安装伴随 Skills | 调用接口和兼容说明 | 不把伴随 Skill 文件打进本仓库 |
 | 平台与 CLI 文档 | 必要命令和验证模式 | 只保留最小、可验证的操作说明 |
 | `mattpocock/skills` | MIT 教学判断 | 保留来源与固定 commit，按现有课程阶段改编 |
+| `coreyhaines31/makerskills` | MIT 书籍处理模式 | 保留来源与固定 commit，只改编到材料摄取和知识萃取 |
 
 ## dbskill 研究结论
 
