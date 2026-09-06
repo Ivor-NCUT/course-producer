@@ -36,6 +36,44 @@
       "prompt": "课程制作人，第一轮试讲结束了，请根据三名学员的作业、访谈和课堂记录迭代下一版。",
       "required_stages": ["pilot_iteration"],
       "assertions": ["区分真实证据与制作方解释", "只做证据支持的最小修订", "保留原版本并追加结果回填条件"]
+    },
+    {
+      "id": "authorized-multistage-continue",
+      "prompt": "材料、方向和飞书目标文档已给出，直接完成课纲、逐字稿、审校并原位更新这些文档，不再逐阶段问我。",
+      "required_stages": [
+        "outline",
+        "lesson_writing",
+        "quality_review",
+        "lark_delivery"
+      ],
+      "assertions": [
+        "继承具体文档原位更新授权，不重复确认",
+        "原子阶段完成后继续直到本次目标满足",
+        "只运行必要验收，完成后停止"
+      ]
+    },
+    {
+      "id": "single-stage-stop",
+      "prompt": "只根据这些知识卡整理课程大纲，不写正文、不创建飞书文档。",
+      "required_stages": [
+        "outline"
+      ],
+      "assertions": [
+        "只完成并检查课程蓝图",
+        "不追加逐字稿、飞书和海报阶段"
+      ]
+    },
+    {
+      "id": "external-action-not-authorized",
+      "prompt": "请把课程稿审校成可供我审阅的版本，公开发布的渠道和正文我还没决定。",
+      "required_stages": [
+        "quality_review"
+      ],
+      "assertions": [
+        "完成可审阅稿，不发起公开发布",
+        "缺发布决定不阻塞审校",
+        "只有准备执行未授权外部动作时才请求具体授权"
+      ]
     }
   ]
 }
